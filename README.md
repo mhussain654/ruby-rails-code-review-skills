@@ -6,13 +6,13 @@ Each finding includes evidence, impact, a proposed fix, and an acceptance check.
 
 ## Install with one command
 
-With Node.js 22.20 or newer, run this once to install the skill for Claude Code, Codex, and GitHub Copilot in VS Code:
+With Node.js 22.20 or newer, inspect the skill at a specific GitHub commit, then run this from the project root with that full commit SHA:
 
 ```sh
-npx skills add mhussain654/ruby-rails-code-review-skills --skill ruby-rails-code-review -a claude-code codex github-copilot -g -y
+npx skills add "mhussain654/ruby-rails-code-review-skills@REVIEWED_COMMIT_SHA" --skill ruby-rails-code-review -a claude-code codex github-copilot
 ```
 
-Keep only the agent identifiers you use to install for fewer clients. Remove `-g` and run from your Rails project root for a project-local install. The installer fetches the [skill](SKILL.md) from GitHub. See the [skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
+Keep only the agent identifiers you use. The command installs at project scope and leaves the installer's confirmation and security checks active. The installer fetches the [skill](SKILL.md) from GitHub. See the [skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
 
 | Client | Start a review |
 | --- | --- |
@@ -20,7 +20,7 @@ Keep only the agent identifiers you use to install for fewer clients. Remove `-g
 | VS Code with GitHub Copilot | Select `/ruby-rails-code-review` in Copilot Chat. |
 | Codex CLI or IDE | Type `$ruby-rails-code-review` followed by your review request. |
 
-Use `npx skills list -g` to verify a global install.
+Use `npx skills list` to verify the project install. Review any audit warnings before proceeding.
 
 ## Install in Claude or ChatGPT on the web
 
