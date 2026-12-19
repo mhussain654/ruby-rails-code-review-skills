@@ -4,19 +4,32 @@ An Agent Skill for reviewing Ruby on Rails pull requests, branches, commit range
 
 Each finding includes evidence, impact, a proposed fix, and an acceptance check. The review ends with a merge recommendation and a record of what was verified.
 
-## Install
+## Install with one command
 
-Download [ruby-rails-code-review.zip](ruby-rails-code-review.zip). Upload the ZIP as-is for web installs. For local installs, extract it and copy the complete `ruby-rails-code-review` folder. Keep `SKILL.md` and its `references/` folder together.
+With Node.js 22.20 or newer, run this once to install the skill for Claude Code, Codex, and GitHub Copilot in VS Code:
 
-| Platform | Installation | Invocation |
-| --- | --- | --- |
-| Claude on the web | Open **Plugins → Skills**, create a skill, and choose **Upload a skill**. Upload the ZIP and enable it. | Ask Claude to use `ruby-rails-code-review`. |
-| Claude Code | Copy the folder into `~/.claude/skills/` for personal use or `.claude/skills/` in your Rails project. | Use `/ruby-rails-code-review` followed by your review request. |
-| Codex CLI or IDE | Copy the folder into `~/.agents/skills/` for personal use or `.agents/skills/` at the root of your Rails project. | Use `$ruby-rails-code-review` followed by your review request. |
-| ChatGPT | Open **Plugins → Skills → Add → Upload from your computer** and select the ZIP. | Ask ChatGPT to use `ruby-rails-code-review`. |
-| VS Code with GitHub Copilot | Copy the folder into `.github/skills/` in your Rails project or `~/.copilot/skills/` for personal use. Open Copilot Chat and select the skill from the slash menu. | Use `/ruby-rails-code-review` in Copilot Chat. |
+```sh
+npx skills add mhussain654/ruby-rails-code-review-skills --skill ruby-rails-code-review -a claude-code codex github-copilot -g -y
+```
 
-For Codex or Claude inside VS Code, follow the corresponding Codex or Claude Code row. Replace an earlier copy of this skill if you installed it as `devboxgpt-rails-review`, so your client discovers only the current version.
+Keep only the agent identifiers you use to install for fewer clients. Remove `-g` and run from your Rails project root for a project-local install. The installer fetches the [skill](SKILL.md) from GitHub. See the [skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
+
+| Client | Start a review |
+| --- | --- |
+| Claude Code | Type `/ruby-rails-code-review` followed by your review request. |
+| VS Code with GitHub Copilot | Select `/ruby-rails-code-review` in Copilot Chat. |
+| Codex CLI or IDE | Type `$ruby-rails-code-review` followed by your review request. |
+
+Use `npx skills list -g` to verify a global install.
+
+## Install in Claude or ChatGPT on the web
+
+Use the [upload ZIP](ruby-rails-code-review.zip) for web apps.
+
+| Client | Installation |
+| --- | --- |
+| Claude | Open **Plugins → Skills**, choose **Upload a skill**, and enable the uploaded skill. |
+| ChatGPT | Open **Plugins → Skills → Add → Upload from your computer** and select the ZIP. |
 
 Platform documentation: [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) · [Claude Code](https://code.claude.com/docs/en/skills) · [Codex](https://developers.openai.com/codex/skills) · [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [VS Code](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference).
 
