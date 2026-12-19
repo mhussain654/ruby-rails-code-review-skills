@@ -6,7 +6,7 @@ Each finding includes evidence, impact, a proposed fix, and an acceptance check.
 
 ## Install
 
-Download [ruby-rails-code-review.zip](ruby-rails-code-review.zip) for web uploads, or clone this repository and copy the complete [ruby-rails-code-review](ruby-rails-code-review/) folder for local use. Keep `SKILL.md` and its `references/` folder together.
+Download [ruby-rails-code-review.zip](ruby-rails-code-review.zip). Upload the ZIP as-is for web installs. For local installs, extract it and copy the complete `ruby-rails-code-review` folder. Keep `SKILL.md` and its `references/` folder together.
 
 | Platform | Installation | Invocation |
 | --- | --- | --- |
