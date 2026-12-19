@@ -1,6 +1,7 @@
 ---
 name: ruby-rails-code-review
 description: Review Ruby and Rails PRs, branches, and diffs for security, performance, architecture, deployment, dead code, and redundant RSpec tests. Give developers fixes and verification steps.
+argument-hint: "[PR URL | branch name] [optional base branch]"
 ---
 
 # Review Rails code
